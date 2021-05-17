@@ -15,8 +15,7 @@ First thing, each year, before anyone on the team starts coding, a new repositor
 5. In the "Initialize repository with:" section, check the "Add a README file" checkbox.
 6. Press the "Create repository" button at the bottom
 
-## Code Needs a Repository
-In order to start using version control on your code, you'll know how to create 
+## Attack of the Clone
 git clone
 
 ## Have Repository, Ready to Develop
