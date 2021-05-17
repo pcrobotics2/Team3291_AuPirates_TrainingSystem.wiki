@@ -1,0 +1,1 @@
+So you have your tools, time for a crash course in controlling time aka version control.    
