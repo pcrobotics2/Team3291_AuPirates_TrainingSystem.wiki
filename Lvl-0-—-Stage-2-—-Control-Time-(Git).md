@@ -7,7 +7,10 @@ First thing, each year, before anyone on the team starts coding, a new repositor
 
 1. Log into GitHub (https://github.com) with the robotics credentials
 2. In the upper right of the browser window, there is plus with a down arrow.   Press that and select "New repository"
-3. In the "Repository name" text field, Team3291_GameName_YYYY.   Replace "GameName" with the name of the current year's game.   Replace YYYY with the current year's 4-digit value.    Ex. 2020's game is Infinite Recharge, so the Repository name is Team3291_InfiniteRecharge_2020.
+3. In the "Repository name" text field, enter Team3291_GameName_YYYY.   
+> * Replace "GameName" with the name of the current year's game.   
+> * Replace YYYY with the current year's 4-digit value.    
+> * Ex. 2020's game is Infinite Recharge, so the Repository name is Team3291_InfiniteRecharge_2020.
 4. Leave repository as public
 5. In the "Initialize repository with:" section, check the "Add a README file" checkbox.
 6. Press the "Create repository" button at the bottom
