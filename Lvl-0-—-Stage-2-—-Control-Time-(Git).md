@@ -1,1 +1,3 @@
-So you have your tools, time for a crash course in controlling time aka version control.    
+So you have your tools, time for a crash course in controlling time aka version control.   
+
+Imagine you're working on a paper for one of your classes.   You save periodically as you continue to write this amazing research paper.   Oh no!   The battery on your laptop died.   You frantically find the power cord to get it recharging.   You boot things up and your research paper is corrupt.   Panic starts to set in, until you remember you've been saving with version control. 
