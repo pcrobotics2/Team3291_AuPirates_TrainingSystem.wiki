@@ -4,7 +4,7 @@ Imagine you're working on a research paper for a class.   You save periodically 
 
 If you're using this to learn how to code, then right now, just read through these steps for now.   Each lesson will tell you want you need to do with any of these.  Knowing how things work a bit behind the scenes and why they are done, helps to create a well coded system.
 
-## Create a Time Machine (Code Repository)
+# Create a Time Machine (Code Repository)
 First thing, each year, before anyone on the team starts coding, a new repository needs to be created on GitHub.   Generally, this should fall to the lead developer, but could be done by any of our coders.  In case, you don't know how to do this, the following steps can be used to do this.
 
 1. Log into GitHub (https://github.com) with the robotics credentials
@@ -17,7 +17,7 @@ First thing, each year, before anyone on the team starts coding, a new repositor
 5. In the "Initialize repository with:" section, check the "Add a README file" checkbox.
 6. Press the "Create repository" button at the bottom
 
-## Attack of the Cloned Repository
+# Attack of the Cloned Repository
 Once a repository exists, you need to setup Visual Studio Code (VSCode) to use that repository.   This is called cloning.    Essentially, you're making a clone of the repository locally to work on.   This cloning process also creates connection between the local clone and the GitHub repository, but we'll get into that more later.
 
 **NOTE**: Make sure to do this before you generate the project.  There is a way to set things up if you've started working on code, but that won't be covered here unless it becomes more frequent.
@@ -36,14 +36,14 @@ Once a repository exists, you need to setup Visual Studio Code (VSCode) to use t
 11. When it's done cloning, VSCode will ask you if you want to open it in a new tab or new window.    That's up to you.
 12. CONGRATULATIONS!!  You've just cloned a repository.
 
-## Have Repository, Ready to Develop
+# Have Repository, Ready to Develop
 git checkout
 
-## Change, Add, Commit, Push, Repeat
+# Change, Add, Commit, Push, Repeat
 git add
 git commit
 git push
 
-## Working With Other Coders, Remember to Do This
+# Working With Other Coders, Remember to Do This
 git update
 git pull
