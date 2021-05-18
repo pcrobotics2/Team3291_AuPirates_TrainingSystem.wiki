@@ -20,4 +20,11 @@ The orientation goal is to make sure your computer is setup so that you can prog
 4. Install Java Extension Pack
 > * https://code.visualstudio.com/docs/java/java-tutorial#_installing-extensions
 
+5. Install ssh
+> * Windows - https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse
+
+6. Setup ssh keys
+> * https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement#user-key-generation
+> * Keep track of where the generated keys are located as you'll need that for GitHub.
+
 Your toolbox should now be setup.   Prepare to learn how to use these tools to program the robot and many other interesting things.
