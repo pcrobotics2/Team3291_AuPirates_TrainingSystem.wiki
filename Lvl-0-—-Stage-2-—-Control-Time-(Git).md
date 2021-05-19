@@ -37,7 +37,7 @@ Once a repository exists, you need to setup Visual Studio Code (VSCode) to use t
 12. CONGRATULATIONS!!  You've just cloned a repository.
 
 # Have Repository, Will Develop
-When working with a team of coders, its good practice to create your own space.   Who doesn't like their own private space?   In git, this means creating a branch of the main repository.    Easiest way to think about this is like a branch from a tree trunk.
+When working with a team of coders, its good practice to create your own space.   Who doesn't like their own private space?   In git, this means creating a branch of the main repository.    Easiest way to think about this is like a branch from a tree trunk.  This will usually only be done 
 
 1. Open VSCode
 2. If you mouse over the third icon down along the left side of VSCode, you see it says "Source Control".   Click on the icon.
