@@ -37,8 +37,15 @@ Once a repository exists, you need to setup Visual Studio Code (VSCode) to use t
 12. CONGRATULATIONS!!  You've just cloned a repository.
 
 # Have Repository, Will Develop
-When working with a team of coders, its good practice to create your own space to code.   Who doesn't like their own private space?   In git, this 
-git checkout
+When working with a team of coders, its good practice to create your own space.   Who doesn't like their own private space?   In git, this means creating a branch of the main repository.    Easiest way to think about this is like a branch from a tree trunk.
+
+1. Open VSCode
+2. If you mouse over the third icon down along the left side of VSCode, you see it says "Source Control".   Click on the icon.
+3. On the little sidebar that pops open, you'll see "Source Control" and 4 icons.   Click on the "...".
+4. You should now see a dropdown menu.  Select Branch->Create Branch From...
+5. Enter branch name.   The branch name should be something descriptive to what you're working on.  Ex. drivetrain-v1
+6. You'll then be asked to pick the reference.    Always select origin/main.
+7. CONGRATULATIONS!!  You've just created a branch.
 
 # Change, Add, Commit, Push, Repeat
 git add
