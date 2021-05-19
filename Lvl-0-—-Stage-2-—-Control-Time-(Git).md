@@ -36,7 +36,7 @@ Once a repository exists, you need to setup Visual Studio Code (VSCode) to use t
 11. When it's done cloning, VSCode will ask you if you want to open it in a new tab or new window.    That's up to you.
 12. CONGRATULATIONS!!  You've just cloned a repository.
 
-# Have Repository, Ready to Develop
+# Have Repository, Will Develop
 When working with a team of coders, its good practice to create your own space to code.   Who doesn't like their own private space?   In git, this 
 git checkout
 
