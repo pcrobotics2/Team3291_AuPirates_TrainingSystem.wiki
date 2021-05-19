@@ -37,6 +37,7 @@ Once a repository exists, you need to setup Visual Studio Code (VSCode) to use t
 12. CONGRATULATIONS!!  You've just cloned a repository.
 
 # Have Repository, Ready to Develop
+When working with a team of coders, its good practice to create your own space to code.   Who doesn't like their own private space?   In git, this 
 git checkout
 
 # Change, Add, Commit, Push, Repeat
