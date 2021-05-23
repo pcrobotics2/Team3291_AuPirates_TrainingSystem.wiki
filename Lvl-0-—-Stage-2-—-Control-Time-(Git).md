@@ -47,10 +47,19 @@ When working with a team of coders, its good practice to create your own space. 
 6. You'll then be asked to pick the reference.    Always select origin/main.
 7. CONGRATULATIONS!!  You've just created a branch.
 
-# Change, Add, Commit, Push, Repeat
-git add
-git commit
-git push
+# Save and Save Often
+So you've started coding.  Like any video game, you need to make sure you save your progress from time to time.   Unlike modern games, you need to pick a stable spot and create your save point.
+
+1. In VSCode, make sure to save all your files you to save with Ctrl-S or File->Save.   Do this for each file.
+2. On the left side, mouse over the 3rd icon, labeled "Source Control", and click it.
+3. There's a textbox that appears in the sidebar that opens open.  Put in a meaningful comment about what you're saving and why.  This textbox doesn't allow for a very detailed comment, but think of it like a tweet.   Be descriptive with limited characters.
+4. At the top of the sidebar, you should see a checkmark.   Mousing over it a label should appear that says "Commit".   Press this checkmark.
+5. A modal will appear.   It will say there are no staged changes to commit.   Press the "Yes" button.
+> * **NOTE**: There's more to this step.   Continue reading this NOTE for more, otherwise move on to the next step.
+> > * In git, you need to stage the changes you want to commit/save.    So doing this on the command-line, you would do 'git add .' in the main project directory.   Then, it does a 'git commit -m "Insert your comment here"'.   These 2 steps are what the comment in the textbox and pressing "Yes" in the modal does.
+6. You need to push your code changes to the repository branch.   To do this, press the '...' icon at the top of the "Source Control" sidebar.
+7. In the menu that appears, select Pull/Push->Push.  This will push your code to the repository as the branch you created.
+8. CONGRATULATIONS!!  You've created a save point.   Make sure to save regularly, but try to make sure you're saving working code.   Though, if you are in the middle of something at the end of robotics and don't want to lose your progress, then save then to knowing that the code isn't finished.
 
 # Working With Other Coders, Remember to Do This
 git update
