@@ -62,5 +62,12 @@ So you've started coding.  Like any video game, you need to make sure you save y
 8. CONGRATULATIONS!!  You've created a save point.   Make sure to save regularly, but try to make sure you're saving working code.   Though, if you are in the middle of something at the end of robotics and don't want to lose your progress, then save then to knowing that the code isn't finished.
 
 # Working With Other Coders, Remember to Do This
-git update
-git pull
+Very few people like group projects.   You each do a part and then have to figure out how to merge your different parts together.   The nice thing about git is that it makes merging changes from multiple people relatively easy.   One thing to note, if more than one person changes the same line in there respective branches and then merges them together, there can be a conflict.    We'll cross this bridge when we get there.   For now, know that this possibility exists.
+
+1. In VSCode, mouse over the 3rd icon on the left, it's called "Source Control", and press it.
+2. At the top of the sidebar that opens, press the "..." icon, which will open a menu.
+3. In the menu that apepars, select Pull/Push->Pull.
+4. CONGRATULATIONS!! You've pulled updates from the code branch.
+> * **NOTE**: This does a couple of things behind the scenes.   One is 'git remote update', which updates the git logs/files with changes others have pushed to GitHub.  Then it does a 'git pull' which pulls those changes down.   
+
+You have COMPLETED the Basic Git tutorial reading.    You'll do some of this only at the beginning of a project and some you will do many times a day.   Use this as you learn and/or forget.   None of us can remember everything we've read.   The more you use this the more it'll be like second nature.   Good luck!
