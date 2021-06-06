@@ -26,4 +26,4 @@ The goal of this lesson is to have you start a guessing game program.   The Dice
 5. As you code, you'll want to test/play your game.   To do this, you can press Ctrl-F5 or select Run->Start Debugging.   This will compile your code and open a terminal pane at the bottom of VSCode.   You can then enter input and see output there.
 
 ## Completion
-To mark this as complete, have the lead navigator (coder) or the navigation (coding) mentor take a look and review with you.
+To mark this as complete, have the lead navigator (coder) or the navigation (coding) mentor take a look and do a code review with you.
