@@ -27,3 +27,6 @@ The goal of this lesson is to have you start a guessing game program.   The Dice
 
 ## Completion
 To mark this as complete, have the lead navigator (coder) or the navigation (coding) mentor take a look and do a code review with you.
+
+## Reminders
+* Commit and push your code.
