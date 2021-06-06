@@ -23,7 +23,7 @@ The goal of this lesson is to have you start a guessing game program.   The Dice
 4. In Main.java, complete the items with TASK in them.
 * **NOTE**: '//' and '/* ... */' are Java comments.    '//' is a comment for a single line.   Like a tweet try to keep line comments short and descriptive.   If you need more room to explain what you're doing then start a line with '/*' and after you're done writing your explanation add '*/' on the next line after your last word.   You'll see examples of these types of comments in the training code.
 
-5. As you code, you'll want to test/play your game.   To do this, you can press Ctrl-F5 or select Run->Start Debugging.   This will compile your code and open a terminal pane at the bottom of VSCode.   You can then enter input and see output there.
+5. As you code, you'll want to test/play your game.   To do this, you can press Fn-F5 or select Run->Start Debugging.   This will compile your code and open a terminal pane at the bottom of VSCode.   You can then enter input and see output there.
 
 ## Completion
 To mark this as complete, have the lead navigator (coder) or the navigation (coding) mentor take a look and do a code review with you.
