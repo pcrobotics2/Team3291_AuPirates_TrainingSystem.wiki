@@ -10,7 +10,30 @@ You've learned:
 While it was fun to create a little game, the game isn't as fun as it could be to play.   Wouldn't it be better if you had more than one guess before it ends, say 5?   What about infinite guesses?
 
 ## Project
+### 5 Guesses
+* Create a loop that loops 5 times that contains the following functionality:
+> * The user prompt
+> * Update the guess check:
+> > * To exit the loop on a successful guess
+> > * To tell the user to try again on an unsuccessful guess
+> > * To tell the user how many tries they have left
+> > * To tell the user if their guess was higher or lower than the rolled number
+> * After the loop has run determine if the user has successfully guessed or not.
+* **Hint**: There are multiple ways to do a loop to do this.
 
+### Infinity Guesses
+#### Pre-Task
+* Before doing this, make sure your changes for 5 Guesses are saved, committed, and pushed to Github.
+* In Source control, Select '...'->Tags->Create Tag.
+* Your cursor will be placed in a text box that says "Tag name".   Enter five_guesses and press Enter.
+> * A git tag is a way to bookmark a particular version of the code that you may want to share or revisit.   Sort of a save point of a specific save point.
+* Once again push to Github. 
+
+#### Task
+* Change the 5 Guesses loop to one that can loop and any functionality in it to end when:
+> * The user guesses the correct value exit the loop.
+> * The user presses any character not an integer.
+> * **HINT**: If you haven't already done this in on your own in a previous lesson/step, find a way to check the user input for number of characters, and if they are numbers or not.  You can ask for help, but you're encouraged to Google, or some other search engine, ways to do this.   Healthy struggling can help understanding and learning, but only you know when struggling isn't helpful for you anymore.
 
 ## Prepare
 1. Make sure your previous project was saved, committed, and pushed to Github.
