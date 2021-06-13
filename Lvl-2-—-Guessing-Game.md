@@ -39,6 +39,7 @@ While it was fun to create a little game, the game isn't as fun as it could be t
 * In Source control, Select '...'->Tags->Create Tag.
 * Your cursor will be placed in a text box that says "Tag name".   Enter five_guesses and press Enter.
 > * A git tag is a way to bookmark a particular version of the code that you may want to share or revisit.   Sort of a save point of a specific save point.
+* Now enter a message to go with the tag.
 * Once again push to Github. 
 
 #### Task
