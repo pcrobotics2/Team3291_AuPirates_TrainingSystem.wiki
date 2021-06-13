@@ -12,8 +12,8 @@ The goal of this lesson is to have you start a guessing game program.   The Dice
 * Select '...'
 * Click Branch->Create Branch From...
 * New branch name should be first letter of your first name, first letter of your middle name, last name, lvl01, four digit year, two digit month, two digit day.
-> * Ex. DeWayne A Cameron on 06/06/2021 would be dacameron-lvl01-20210606
-* When it as for a ref for your branch select origin/training/level01
+> * Example: DeWayne A Cameron on 06/06/2021 would be dacameron-lvl01-20210606
+* When it asks for a ref for your branch select origin/training/level01
 * Ready to start coding
 
 2. Go back to the Explorer section, open the adventure folder.
